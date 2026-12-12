@@ -7,5 +7,5 @@ print(array)
 array[-1] += 4
 print(array)
 
-array[len(array)//2] *= 2
+array[len(array) // 2] *= 2
 print(array)
