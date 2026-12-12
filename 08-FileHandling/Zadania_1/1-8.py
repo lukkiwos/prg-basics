@@ -6,8 +6,6 @@ def read_from_file(name):
 file_content = read_from_file('pets.txt')
 file_split = file_content.split()
 
-count = 0
-for line in file_split:
-    count += len(line)
+length = len(file_split)
 
-print(f"Total words in the text: {count}")
+print(f"Total words in the text: {length}")
